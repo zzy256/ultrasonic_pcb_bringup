@@ -1,0 +1,10 @@
+name: stm32-serial-tool
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pyqt6
+  - pyqtgraph
+  - pyserial
+  - numpy
+  - pytest

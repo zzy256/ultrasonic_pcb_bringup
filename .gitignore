@@ -1,0 +1,16 @@
+# ---- Host (Python / PyQt) ----
+host/.conda/
+host/.pytest_cache/
+host/.codegraph/
+**/__pycache__/
+*.pyc
+
+# ---- Firmware (Keil uVision) build outputs ----
+firmware/Objects/
+firmware/Listings/
+*.uvguix.*
+*.bak
+*.scvd
+
+# ---- Editor / misc ----
+.vscode/
